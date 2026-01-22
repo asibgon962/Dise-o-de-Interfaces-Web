@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+<title>Ejercicio 2 Grid Avanzado</title>
+
+<style>
+  .row div {
+    border: 2px solid black;
+    text-align: center;
+    padding: 10px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Fila superior -->
+  <div class="row">
+    <div class="col-12 col-md-3 bg-primary text-white">1</div>
+    <div class="col-12 col-md-6 bg-primary text-white">2</div>
+    <div class="col-12 col-md-3 bg-primary text-white">3</div>
+  </div>
+
+  <!-- Fila con columnas anidadas -->
+  <div class="row">
+
+    <div class="col-12 col-md-4 bg-success">
+      <div class="row">
+        <div class="col-6 bg-warning">a</div>
+        <div class="col-6 bg-warning">b</div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-8 bg-info">
+      <div class="row">
+        <div class="col bg-danger text-white">1</div>
+        <div class="col bg-danger text-white">2</div>
+        <div class="col bg-danger text-white">3</div>
+        <div class="col bg-danger text-white">4</div>
+        <div class="col bg-danger text-white">5</div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

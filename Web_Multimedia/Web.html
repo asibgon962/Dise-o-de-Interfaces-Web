@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyecto Web Multimedia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --primario: #2563eb;
+      --oscuro: #1f2937;
+      --claro: #f9fafb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, Arial, sans-serif;
+      margin: 0;
+      background: var(--claro);
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--oscuro), var(--primario));
+      color: white;
+      padding: 40px 20px;
+    }
+
+    header h1 { margin: 0; }
+
+    nav a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 40px 20px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .contenedor {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 { color: var(--primario); }
+
+    video, iframe, object, audio {
+      width: 100%;
+      margin-top: 15px;
+      border-radius: 12px;
+    }
+
+    footer {
+      background: var(--oscuro);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: var(--primario);
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="contenedor">
+    <h1>Proyecto Web Multimedia</h1>
+    <nav>
+      <a href="#video">Vídeo</a>
+      <a href="#audio">Audio</a>
+      <a href="#youtube">YouTube</a>
+      <a href="#object">Object</a>
+      <a href="#embed">Embed</a>
+    </nav>
+  </div>
+</header>
+
+<section class="contenedor">
+  <h2>Imagen Responsive</h2>
+  <img src="./media/Cartel - Diseño Web.jpg" alt="Imagen de portada" style="width:100%; border-radius:12px;">
+  <p>Uso de imágenes adaptables y buenas prácticas de accesibilidad (atributo alt).</p>
+</section>
+
+<section id="video" class="contenedor">
+  <h2>Vídeo HTML5 con múltiples fuentes</h2>
+  <video controls preload="metadata" poster="./media/Cartel - Diseño Web.jpg">
+    <source src="./media/YTDown.com_YouTube_Por-que-el-oro-ha-subido-tanto-de-precio_Media_TCjKR_OeseA_001_1080p.mp4" type="video/mp4">
+    <source src="./media/YTDown.com_YouTube_Por-que-el-oro-ha-subido-tanto-de-precio_Media_TCjKR_OeseA_001_1080p.ogg" type="video/ogg">
+  </video>
+  <p>Se utilizan varios formatos y atributos avanzados como <strong>preload</strong> y <strong>poster</strong>.</p>
+</section>
+
+<section class="contenedor">
+  <h2>Interacción básica con JavaScript</h2>
+  <button onclick="document.querySelector('video').play()">Reproducir vídeo</button>
+  <button onclick="document.querySelector('video').pause()">Pausar vídeo</button>
+  <p>Control del DOM multimedia usando JavaScript.</p>
+</section>
+
+<section id="audio" class="contenedor">
+  <h2>Audio HTML5</h2>
+  <audio controls preload="none">
+    <source src="./media/Bohemian Rhapsody.mp3" type="audio/mpeg">
+    <source src="./media/Bohemian Rhapsody.ogg" type="audio/ogg">
+  </audio>
+  <p>Ejemplo de reproductor de audio con control de carga.</p>
+</section>
+
+<section id="youtube" class="contenedor">
+  <h2>Integración de YouTube</h2>
+  <iframe height="420"
+    src="https://www.youtube.com/embed/tgbNymZ7vqY?controls=1"
+    title="Vídeo de YouTube"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+  <p>Uso de contenido externo mediante <strong>iframe</strong>.</p>
+</section>
+
+<section id="object" class="contenedor">
+  <h2>Elemento &lt;object&gt; (PDF incrustado)</h2>
+  <object data="./docs/HTML Media-Video-Audio-PlugIns-YouTube-ES.pdf" type="application/pdf" height="500">
+    <p>No se puede mostrar el PDF. <a href="ejemplo.pdf">Descargar</a></p>
+  </object>
+</section>
+
+<section id="embed" class="contenedor">
+  <h2>Elemento &lt;embed&gt;</h2>
+  <embed src="./media/Cartel - Diseño Web.jpg" height="200">
+  <p>Ejemplo de recurso incrustado mediante embed.</p>
+</section>
+
+
+<footer>
+  <p>FP Grado Superior · Proyecto Multimedia HTML5</p>
+</footer>
+
+</body>
+</html>

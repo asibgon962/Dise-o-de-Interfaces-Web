@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+<title>Ejercicio Offset y Order</title>
+
+<style>
+  .row div {
+    border: 2px solid white;
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 10px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Header -->
+  <div class="row">
+    <div class="col-12 bg-secondary text-white">HEADER</div>
+  </div>
+
+  <!-- Fila con offsets -->
+  <div class="row">
+    <div class="col-3 offset-1 bg-warning">1</div>
+    <div class="col-3 offset-1 bg-warning">2</div>
+
+    <div class="w-100 d-none d-md-block"></div>
+
+    <div class="col-3 offset-md-1 bg-warning">3</div>
+    <div class="col-3 offset-md-1 bg-warning">4</div>
+  </div>
+
+  <!-- Fila con orden cambiado -->
+  <div class="row">
+    <div class="col order-md-4 bg-info">a</div>
+    <div class="col order-md-3 bg-info">b</div>
+    <div class="col order-md-2 bg-info">c</div>
+    <div class="col order-md-1 bg-info">d</div>
+  </div>
+
+  <!-- Fila naranja con offset y ocultar -->
+  <div class="row">
+    <div class="col-6 col-md-4 offset-md-2 order-md-2 bg-warning">X</div>
+    <div class="col-6 col-md-4 order-md-1 bg-warning d-none d-sm-block">Y</div>
+  </div>
+
+  <!-- Filas por dispositivo -->
+  <div class="row d-none d-md-block bg-primary text-white">Desktop</div>
+  <div class="row d-none d-sm-block d-md-none bg-success text-white">Tablet</div>
+  <div class="row d-sm-none bg-danger text-white">Mobile</div>
+
+  <!-- Footer oculto en xs -->
+  <div class="row d-none d-sm-block bg-dark text-white">FOOTER</div>
+
+</div>
+
+</body>
+</html>
